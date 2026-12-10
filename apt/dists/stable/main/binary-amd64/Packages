@@ -1,0 +1,25 @@
+Package: intellicasita-support
+Architecture: amd64
+Version: 1.1.0~s1i
+Priority: optional
+Section: admin
+Maintainer: IntelliCasita <support@intellicasita.com>
+Depends: python3 (>= 3.11), systemd, ca-certificates, iproute2, sudo
+Suggests: openssh-server
+Filename: pool/main/i/intellicasita-support/intellicasita-support_1.1.0~s1i_amd64.deb
+Size: 16004064
+MD5sum: 107129cb043a1753ba7179ea5d37da83
+SHA1: fc355c4f7b6c110686ac554d87144aea225ea387
+SHA256: 8371feb891ca1f94779c240332f24c358402b110b839c063bad6204de3154655
+SHA512: 82fb99c2c16a243c126cf6c848117ac3cdd525241475f420d0a4f1f808767a8fb5550827913289bcb076c1c511b5fcbfc4f34fa20f199f44961cb7584f65dccc
+Description: IntelliCasita Support (request, approval, remote support controls)
+ Lets the owner of this computer request IntelliCasita remote support. After the
+ IntelliCasita Owner approves the request by email, the pinned NetBird VPN client
+ and the MeshCentral agent are installed. Support Access and Privacy mode can be
+ switched off at any time from the local page; with Support off, SSH over the VPN
+ is refused. Uninstalling retires this computer on the server first.
+ .
+ Never changes the hostname, network, firewall, sleep, display manager or SSH
+ authentication settings. Refuses to install next to an existing NetBird or
+ MeshCentral agent.
+

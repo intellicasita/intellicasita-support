@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 10 Dec 2026 18:53:45 +0000
+Description: IntelliCasita Support for Debian 13
+Label: IntelliCasita
+Origin: IntelliCasita
+Suite: stable
+MD5Sum:
+ f7dbc4ad5960498bb76343b0ff9a509d             1304 main/binary-amd64/Packages
+ ba48dd6801e86e42b2a4d164e793d307              798 main/binary-amd64/Packages.gz
+ b849c3cab437619ad5670cbab8cf8b09               95 main/binary-amd64/Release
+SHA1:
+ dd4c949052a330a7c50a975c843de1f23d9314d3             1304 main/binary-amd64/Packages
+ f857a760c9a405fe9f94165cefa957edb97e8f62              798 main/binary-amd64/Packages.gz
+ 6cbfe6acab32ed2ff7e8c1f1328dbf0778b724ed               95 main/binary-amd64/Release
+SHA256:
+ 7ce09bc109128624143eb65767a6c7f1b493207036d76e9171003971af3e5d77             1304 main/binary-amd64/Packages
+ f5bc9b614617d64d11b05d88b7703edb12453ac429037d70f697060560c21751              798 main/binary-amd64/Packages.gz
+ 91797912154b5e466a586a6464a5df4f7bf20935d409698a0620397cfd894705               95 main/binary-amd64/Release
+SHA512:
+ 50bdefa600a911b0b17a616a2a09f5d7c68774350a4a06dcf55b332fd62700f59aed2a1d4ebb25326e9ef0cfb6381d9ccb08d342b167232190989eb7530a70af             1304 main/binary-amd64/Packages
+ b54e0800ea7d5f0f5072d2a4a4ae6dbf415a1cef54922f2e93ed42999b47eebc7f3c3f2669132418a4204636b49e08403921ad4b284dc0cddc6ea4f48c438c81              798 main/binary-amd64/Packages.gz
+ 212fcda8a45d2fb5a96aabbefcfa8bdc19bb45fee0684041e7da7cd2b72a3bae4827701f62013acfa45bd297349d0f4addc0a0767f7d13f4c269d1d45562cdb3               95 main/binary-amd64/Release
